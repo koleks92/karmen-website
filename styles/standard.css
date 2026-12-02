@@ -76,6 +76,7 @@ button {
 header {
   background-color: var(--light-pink);
   height: 4rem;
+  z-index: 2;
 }
 
 #header__inside {
@@ -187,6 +188,8 @@ footer {
   gap: 0.5rem;
   grid-column: 2 / -1;
   grid-row: 1 / 2;
+  flex-wrap: balance;
+  justify-content: center;
 }
 
 .footer__navbar__link {
@@ -271,7 +274,7 @@ footer {
 }
 
 #newsletter__input__div button {
-  align-self: stretch; /* button fills the container's inner height */
+  align-self: stretch;
   margin: 0.5rem;
   cursor: pointer;
   transition: margin 0.25s ease;
@@ -279,4 +282,29 @@ footer {
 
 #newsletter__input__div button:hover {
   margin: 0;
+}
+
+/* MEDIA QUERIES */
+
+/* EXTRA FOR FOOTER */
+
+/* TABLET */
+@media screen and (max-width: 769px) {
+  #footer__inside > img {
+    zoom: 0.6;
+  }
+
+  #footer__inside {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  #footer__navbar {
+    gap: 0;
+
+  }
+
+  #newsletter__input__div {
+    width: 80%;
+  }
 }
