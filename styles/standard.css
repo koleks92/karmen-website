@@ -289,7 +289,7 @@ footer {
 /* EXTRA FOR FOOTER */
 
 /* TABLET */
-@media screen and (max-width: 769px) {
+@media screen and (max-width: 768px) {
   #footer__inside > img {
     zoom: 0.6;
   }
@@ -306,5 +306,12 @@ footer {
 
   #newsletter__input__div {
     width: 80%;
+  }
+}
+
+/* MOBILE */
+@media screen and (max-width: 360px) {
+  #navbar {
+    display: none;
   }
 }
