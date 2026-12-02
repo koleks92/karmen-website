@@ -4,6 +4,8 @@
 :root {
   --bg: #fff;
   --text: #8093a7;
+  --input-text: #a7b0b4;
+  --headings: #24282a;
   --light-pink: #fff0f0;
   --pink: #ffe9e9;
   --dark-pink: #f9c4d2;
@@ -46,7 +48,8 @@ h3,
 h4,
 h5,
 h6,
-a {
+a,
+button {
   font-family: "Rubik", sans-serif;
 }
 
@@ -56,8 +59,17 @@ a {
 }
 
 p,
-span {
+span,
+input {
   font-family: "Roboto", sans-serif;
+}
+
+button {
+  border-radius: 3rem;
+  background: linear-gradient(to left, #ffe9e9, #f9c4d2);
+  border: 0;
+  font-size: 18px;
+  aspect-ratio: 5/2;
 }
 
 /* Header */
@@ -147,14 +159,18 @@ header {
 
 /* FOOTER */
 footer {
+  margin-top: 5rem;
+  position: relative;
+}
+
+#footer__background {
   background-color: var(--footer-bg);
-  height: 25rem;
 }
 
 #footer__inside {
   margin: 0 auto;
+  height: 25rem;
   max-width: 1440px;
-  height: 100%;
   display: grid;
   grid-template-columns: 1fr 2fr;
   align-items: center;
@@ -180,15 +196,19 @@ footer {
   height: 4rem;
   width: 8rem;
   border-radius: 4px;
-  transition: box-shadow 0.1s ease-in-out, background-color 0.1s ease-in-out ;
+  transition:
+    box-shadow 0.1s ease-in-out,
+    background-color 0.1s ease-in-out;
 }
 
-.footer__navbar__link:hover {
+.footer__navbar__link:hover,
+.footer__navbar__link--current {
   background-color: var(--footer-link-hover);
   box-shadow: 0px 10px 20px 8px var(--pink-shadow);
 }
 
-.footer__navbar__link:hover a {
+#footer__navbar .footer__navbar__link--current a,
+#footer__navbar .footer__navbar__link:hover a {
   color: var(--bg);
 }
 
@@ -199,4 +219,64 @@ footer {
 
 .footer__navbar__link img {
   vertical-align: middle;
+}
+
+/* Newsletter */
+#newsletter {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#newsletter h3 {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--headings);
+}
+
+#newsletter__input__div {
+  margin: 0 auto;
+  width: 45rem;
+  height: 6rem;
+  background-color: var(--bg);
+  box-shadow: 0px 10px 20px 8px var(--pink-shadow);
+  border-radius: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transform: translate(0, 50%);
+}
+
+#newsletter__input__div img {
+  margin: 0 2rem;
+}
+
+#newsletter__input__div input {
+  flex: 1;
+  border: 0;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--input-text);
+}
+
+#newsletter__input__div input::placeholder {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+#newsletter__input__div input:focus {
+  outline: none;
+}
+
+#newsletter__input__div button {
+  align-self: stretch; /* button fills the container's inner height */
+  margin: 0.5rem;
+  cursor: pointer;
+  transition: margin 0.25s ease;
+}
+
+#newsletter__input__div button:hover {
+  margin: 0;
 }

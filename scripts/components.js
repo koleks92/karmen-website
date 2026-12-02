@@ -18,10 +18,9 @@ async function loadComponents() {
   }
 }
 
-
 // Set active link
 function setCurrentLink() {
-    // Get the path
+  // Get the path
   const current = location.pathname.split("/").pop() || "index.html";
 
   // Search for the links
@@ -29,6 +28,15 @@ function setCurrentLink() {
     // If current path matches the link set the class
     if (link.getAttribute("href") === current) {
       link.closest(".navbar__link")?.classList.add("navbar__link--current");
+      link.setAttribute("aria-current", "page");
+    }
+  });
+
+  // Search for the links
+  document.querySelectorAll("#footer__navbar a").forEach((link) => {
+    // If current path matches the link set the class
+    if (link.getAttribute("href") === current) {
+      link.closest(".footer__navbar__link")?.classList.add("footer__navbar__link--current");
       link.setAttribute("aria-current", "page");
     }
   });
