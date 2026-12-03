@@ -1,3 +1,4 @@
+// Components
 async function loadComponents() {
   try {
     // Create slots from the document
@@ -11,12 +12,28 @@ async function loadComponents() {
       }),
     );
 
+    // Set active linke style
     setCurrentLink();
+
+    // Burger button
+    document
+      .querySelector("#burger__div")
+      .addEventListener("click", toggleMobileMenu);
+
+    document.querySelectorAll(".burger__button").forEach((b) => {
+      b.addEventListener("click", toggleMobileMenu);
+    });
+
+    document
+      .querySelector("#x__button")
+      .addEventListener("click", toggleMobileMenu);
   } finally {
     // Show the page after loading
     document.body.style.visibility = "visible";
   }
 }
+
+loadComponents();
 
 // Set active link
 function setCurrentLink() {
@@ -36,10 +53,16 @@ function setCurrentLink() {
   document.querySelectorAll("#footer__navbar a").forEach((link) => {
     // If current path matches the link set the class
     if (link.getAttribute("href") === current) {
-      link.closest(".footer__navbar__link")?.classList.add("footer__navbar__link--current");
+      link
+        .closest(".footer__navbar__link")
+        ?.classList.add("footer__navbar__link--current");
       link.setAttribute("aria-current", "page");
     }
   });
 }
 
-loadComponents();
+// Burger / Mobile menu
+function toggleMobileMenu() {
+  document.querySelector("#footer__navbar").classList.toggle("active");
+  document.querySelector("#x__button").classList.toggle("active");
+}
