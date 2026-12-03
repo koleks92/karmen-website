@@ -22,6 +22,7 @@
 * {
   padding: 0;
   margin: 0;
+  scroll-behavior: smooth;
 }
 
 /* components.js requirements */
@@ -72,6 +73,14 @@ button {
   aspect-ratio: 5/2;
 }
 
+/* Arrow Up */
+#arrow {
+  position: fixed;
+  bottom: 5%;
+  right: 5%;
+  z-index: 999;
+}
+
 /* Header */
 header {
   background-color: var(--light-pink);
@@ -96,6 +105,10 @@ header {
   font-family: "Rubik", sans-serif;
   color: var(--black);
   font-weight: 500;
+}
+
+#burger__div {
+  display: none;
 }
 
 /* Navbar */
@@ -183,12 +196,16 @@ footer {
   margin-left: 4rem;
 }
 
+#footer__burger__div {
+  display: none;
+}
+
 #footer__navbar {
   display: flex;
   gap: 0.5rem;
   grid-column: 2 / -1;
   grid-row: 1 / 2;
-  flex-wrap: balance;
+  flex-wrap: wrap;
   justify-content: center;
 }
 
@@ -288,6 +305,15 @@ footer {
 
 /* EXTRA FOR FOOTER */
 
+@media screen and (max-width: 1200px) {
+  #footer__navbar {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin: 0 1rem;
+  }
+}
+
 /* TABLET */
 @media screen and (max-width: 768px) {
   #footer__inside > img {
@@ -301,11 +327,66 @@ footer {
 
   #footer__navbar {
     gap: 0;
-
   }
 
   #newsletter__input__div {
     width: 80%;
+  }
+}
+
+/* MIDDLE CASES */
+@media screen and (max-width: 630px) {
+  #header__inside {
+    justify-content: space-around;
+  }
+
+  #header__inside > img {
+    height: 43px;
+  }
+
+  #navbar,
+  #footer__navbar {
+    display: none;
+  }
+
+  #footer__inside > img {
+    margin-left: 0;
+    zoom: 1;
+    height: 43px;
+  }
+
+  #footer__inside {
+    display: flex;
+    justify-content: space-around;
+    height: 11rem;
+  }
+
+  #burger__div,
+  #footer__burger__div {
+    display: flex;
+  }
+
+  #newsletter h3 {
+    font-size: 1rem;
+  }
+
+  #newsletter__input__div {
+    height: 50px;
+  }
+
+  #newsletter__input__div img {
+    height: 12px;
+    margin: 0 0.5rem;
+  }
+
+  #newsletter__input__div input::placeholder,
+  #newsletter__input__div input {
+    font-size: 10px;
+    min-width: 0;
+  }
+
+  #newsletter__input__div button {
+    font-size: 10px;
   }
 }
 
