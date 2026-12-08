@@ -241,7 +241,11 @@
     font-size: 18px;
   }
 
-  #best_offers__title h2 {
+  #best_offers {
+      margin-top: 6rem;
+  }
+
+  #best_offers__title h2, #blog h2 {
     font-size: 1.5rem;
   }
 
@@ -279,6 +283,13 @@
    .product__price {
     text-align: end;
   }
+
+  #blog__articles {
+    grid-template-columns: 80%;
+    justify-content: center;
+  }
+
+
 }
 
 /* MIDDLE CASES */
