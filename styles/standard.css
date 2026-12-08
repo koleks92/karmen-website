@@ -68,7 +68,7 @@ input {
   font-family: "Roboto", sans-serif;
 }
 
-button {
+button, .button {
   border-radius: 3rem;
   background: linear-gradient(to left, #ffe9e9, #f9c4d2);
   border: 0;
