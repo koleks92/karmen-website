@@ -6,6 +6,8 @@
   --text: #8093a7;
   --input-text: #a7b0b4;
   --headings: #24282a;
+  --headings-gray: #939fa4;
+  --product-bg: #ffe9e9;
   --light-pink: #fff0f0;
   --pink: #ffe9e9;
   --dark-pink: #f9c4d2;
@@ -52,6 +54,7 @@ h6,
 a,
 button {
   font-family: "Rubik", sans-serif;
+  color: var(--headings);
 }
 
 a {
@@ -71,6 +74,11 @@ button {
   border: 0;
   font-size: 18px;
   aspect-ratio: 5/2;
+}
+
+main {
+  max-width: 1440px;
+  margin: 0 auto;
 }
 
 /* Arrow Up */

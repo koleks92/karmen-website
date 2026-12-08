@@ -9,12 +9,64 @@
   </head>
   <body>
     <div id="wrapper">
-        <!-- HEADER -->
-      <header data-component="components/header.html">
-      </header>
+      <!-- HEADER -->
+      <header data-component="components/header.html"></header>
       <!-- MAIN -->
       <main>
+        <!-- ARROW UP -->
         <div data-component="components/arrow.html"></div>
+        <!-- HERO -->
+        <section id="hero">
+          <picture id="hero_img">
+            <source media="(width < 600px)" srcset="images/hero-big.png" />
+            <source media="(width >= 600px)" srcset="images/hero-big.png" />
+            <img id="hero_img" src="images/hero-big.png" alt="Hero Image" />
+          </picture>
+          <div id="hero_text">
+            <h1>Karmen</h1>
+            <h2>- En grønnere udsigt</h2>
+          </div>
+        </section>
+        <section id="best_offers" class="narrow_section">
+          <div id="best_offers__title">
+            <h2>Bedste <span class="gray_heading">tilbud</span></h2>
+            <button>Se alle produkter</button>
+          </div>
+          <div class="product">
+            <div class="product__image">
+              <img alt="Canvas" src="images/staffeli-1.png" />
+            </div>
+            <div class="product__title">
+              <div>
+                <p>Mini staffeli</p>
+                <p>Inkl. malerlærred</p>
+              </div>
+            </div>
+            <div class="product__price">
+              <div>
+                <p>30 kr</p>
+                <p>Før: 95kr</p>
+              </div>
+            </div>
+          </div>
+          <div class="product">
+            <div class="product__image">
+              <img alt="Canvas" src="images/plante-3.png" />
+            </div>
+            <div class="product__title">
+              <div>
+                <p>Sukkulent</p>
+                <p>Grøn plante</p>
+              </div>
+            </div>
+            <div class="product__price">
+              <div>
+                <p>50 kr</p>
+                <p>Før: 150kr</p>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
       <!-- FOOTER -->
       <footer data-component="components/footer.html"></footer>

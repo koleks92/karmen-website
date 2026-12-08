@@ -1,1 +1,137 @@
 @import url(standard.css);
+
+/* GENERAL */
+.narrow_section {
+  padding: 6.5rem 7rem 8rem;
+}
+
+.gray_heading {
+  color: var(--headings-gray);
+  font-weight: 300;
+}
+
+/* HERO */
+#hero {
+  display: grid;
+}
+
+#hero img {
+  width: 100%;
+}
+
+#hero_img {
+  grid-row: 1 / -1;
+  grid-column: 1 / -1;
+}
+
+#hero_text {
+  grid-column: 1 / -1;
+  grid-row: 1 / -1;
+  justify-self: end;
+  align-self: center;
+  margin-right: 232px;
+  text-align: end;
+}
+
+#hero_text h1 {
+  font-size: 4rem;
+  color: var(--bg);
+}
+
+#hero_text h2 {
+  font-style: italic;
+  color: var(--bg);
+  font-size: 36px;
+  font-weight: 400;
+}
+
+/* BEST OFFERS */
+#best_offers {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 10rem;
+  background-color: #f5f7f9;
+}
+
+#best_offers__title {
+  display: flex;
+  justify-content: space-between;
+}
+
+#best_offers h2 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+#best_offers button {
+  font-size: 1rem;
+  max-height: 4rem;
+  padding: 0rem 1rem;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+#best_offers button:hover {
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.product {
+  display: flex;
+  flex-direction: row;
+  max-height: 10rem;
+  margin-left: 4rem;
+  transition:
+    background-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+}
+
+.product__image {
+  position: relative;
+  left: -4rem;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0.5rem 0;
+  background-color: #ffe9e9;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.product__image > img {
+  max-height: 90%;
+}
+
+.product__title,
+.product__price {
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Rubik", sans-serif;
+}
+
+.product__title p:first-child,
+.product__price p:first-child {
+  color: var(--headings);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.product__title p:nth-child(2),
+.product__price p:nth-child(2) {
+  margin-top: 0.5rem;
+  color: var(--input-text);
+  font-size: 16px;
+}
+
+/* Product effect */
+.product:hover {
+  background-color: var(--bg);
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.product:hover .product__image {
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
