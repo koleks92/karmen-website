@@ -5,8 +5,6 @@
   padding: 6.5rem 7rem 8rem;
 }
 
-
-
 /* HERO */
 #hero {
   display: grid;
@@ -225,4 +223,68 @@
 
 #blog .button:hover {
   box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* RWD */
+
+/* TABLET */
+@media screen and (max-width: 768px) {
+  #hero_text {
+    margin-right: 104px;
+  }
+
+  #hero_text h1 {
+    font-size: 36px;
+  }
+
+  #hero_text h2 {
+    font-size: 18px;
+  }
+
+  #best_offers__title h2 {
+    font-size: 1.5rem;
+  }
+
+  #best_offers__title > a {
+    font-size: 12px;
+  }
+
+  .product {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-height: fit-content;
+    margin-left: 0rem;
+  }
+
+  .product__image {
+    left: 0;
+  }
+
+  .product__image > img {
+    width: 50%;
+    scale: 0.8;
+  }
+
+  .product__info {
+    display: flex;
+    margin: 1rem 0 2rem;
+    width: 100%;
+  }
+
+  .product__title,
+  .product__price {
+    align-items: normal;
+  }
+   .product__price {
+    text-align: end;
+  }
+}
+
+/* MIDDLE CASES */
+@media screen and (max-width: 630px) {
+}
+
+/* MOBILE */
+@media screen and (max-width: 360px) {
 }
