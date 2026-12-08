@@ -5,10 +5,7 @@
   padding: 6.5rem 7rem 8rem;
 }
 
-.gray_heading {
-  color: var(--headings-gray);
-  font-weight: 300;
-}
+
 
 /* HERO */
 #hero {
