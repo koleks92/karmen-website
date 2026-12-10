@@ -17,6 +17,7 @@
   --black: #000000;
   --footer-bg: #f9f5f5;
   --footer-link-hover: #f9c4d2;
+  --special-section-bg: #f5f7f9;
 }
 
 /* DESKTOP FIRST */
@@ -75,6 +76,11 @@ button,
   border: 0;
   font-size: 18px;
   aspect-ratio: 5/2;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.button:hover {
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
 }
 
 main {
@@ -362,7 +368,7 @@ footer {
 }
 
 #instagram h2 {
-  font-size: 48px;
+  font-size: clamp(20px, 1vw, 48px);
   text-align: center;
 }
 

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/products.css" />
+    <script src="scripts/standard.js" defer></script>
+    <title>Karmen Site</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <!-- HEADER -->
+      <header data-component="components/header.html"></header>
+      <!-- MAIN -->
+      <main>
+        <!-- ARROW UP -->
+        <div data-component="components/arrow.html"></div>
+        <!-- PRODUCTS -->
+        <section id="products__section" class="narrow_section">
+          <h1>Alle <span class="gray_heading">produkter</span></h1>
+          <div id="products">
+            <div class="product">
+              <div class="product__image">
+                <img alt="Product image" src="images/staffeli-1.png" />
+              </div>
+              <div class="product__info">
+                <p class="product__info__title">Mini staffeli</p>
+                <p class="product__info__price">
+                  <span class="gray__crossed">95kr</span> 30kr
+                </p>
+                <a class="button">Læs mere</a>
+              </div>
+            </div>
+            <div class="product">
+              <div class="product__image">
+                <img alt="Product image" src="images/plante-3.png" />
+              </div>
+
+              <div class="product__info">
+                <p class="product__info__title">Sukkulent</p>
+                <p class="product__info__price">
+                  <span class="gray__crossed">150kr</span> 50kr
+                </p>
+                <a class="button">Læs mere</a>
+              </div>
+            </div>
+            <div class="product">
+              <div class="product__image">
+                <img alt="Product image" src="images/kurv-1.png" />
+              </div>
+
+              <div class="product__info">
+                <p class="product__info__title">Kurv</p>
+                <p class="product__info__price">50kr</p>
+                <a class="button">Læs mere</a>
+              </div>
+            </div>
+            <div class="product">
+              <div class="product__image">
+                <img alt="Product image" src="images/ugle-1.png" />
+              </div>
+
+              <div class="product__info">
+                <p class="product__info__title">Ugle</p>
+                <p class="product__info__price">50kr</p>
+                <a class="button">Læs mere</a>
+              </div>
+            </div>
+            <div class="product">
+              <div class="product__image">
+                <img alt="Product image" src="images/krokodille-1.png" />
+              </div>
+
+              <div class="product__info">
+                <p class="product__info__title">Krokodille</p>
+                <p class="product__info__price">65kr</p>
+                <a class="button">Læs mere</a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section
+          id="instagram"
+          class="narrow_section"
+          data-component="components/instagram.html"
+        ></section>
+      </main>
+      <!-- FOOTER -->
+      <footer data-component="components/footer.html"></footer>
+    </div>
+  </body>
+</html>
