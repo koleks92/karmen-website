@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/product_1.css" />
+    <script src="scripts/standard.js" defer></script>
+    <script src="scripts/gallery.js" defer></script>
+
+    <title>Karmen Site</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <!-- HEADER -->
+      <header data-component="components/header.html"></header>
+      <!-- MAIN -->
+      <main>
+        <!-- ARROW UP -->
+        <div data-component="components/arrow.html"></div>
+        <!-- PRODUCTS -->
+        <div id="product__section" class="narrow_section">
+          <div id="gallery__container">
+            <img
+              id="product__image"
+              alt="Product image"
+              src="images/plante-1.png"
+            />
+            <div id="left__button">
+              <img src="images/arrow_left.png" />
+            </div>
+            <div id="right__button">
+              <img src="images/arrow_right.png" />
+            </div>
+            <div id="buttons">
+              <img
+                id="1"
+                class="buttons"
+                src="images/full_button.png"
+                alt="Image 1"
+              />
+              <img
+                id="2"
+                class="buttons"
+                src="images/empty_button.png"
+                alt="Image 1"
+              />
+              <img
+                id="3"
+                class="buttons"
+                src="images/empty_button.png"
+                alt="Image 1"
+              />
+            </div>
+          </div>
+          <div id="product__container">
+            <h1>Sukkulent</h1>
+            <p>
+              Det er fantastisk med grønne planter, der både er yndige og nemme
+              at holde - og det er lige præcis tilfældet med sukkulenter. Den
+              hårdføre plante kommer i tusindvis af forskellige sorter, hvoraf
+              de mest almindelige slags, som rosetblomst, stenurt, paradistræ,
+              husløg og diverse kaktus, fortsat dukker op i flere og flere
+              vindueskarme herhjemme. Sukkulenten er nemlig ideel som
+              stueplante, fordi den stortrives i den tørre, varme luft i vores
+              bolig.
+            </p>
+            <img alt="FSC" src="images/fsc.png" />
+            <a class="button">Læg i kurven</a>
+          </div>
+        </div>
+        <section id="extra__info" class="narrow_section">
+          <h1>Info på vores <span class="gray_heading">Fairtrade </span></h1>
+          <!-- ARTICLE 1 -->
+          <article class="extra__info__section">
+            <h2>Ydelser til arbejdere og deres familier</h2>
+            <div class="extra__info__section__data">
+              <p>Uddannelse til arbejdere og deres familier</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>27%</p>
+                </div>
+              </div>
+            </div>
+            <div class="extra__info__section__data">
+              <p>Andre ydelser for arbejde og deres familier</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>20%</p>
+                </div>
+              </div>
+            </div>
+            <div class="extra__info__section__data">
+              <p>Finans- og låneydelser til arbejdere og deres familier</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>17%</p>
+                </div>
+              </div>
+            </div>
+            <div class="extra__info__section__data">
+              <p>Sundhedsydelser til arbejdere og deres familier</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>14%</p>
+                </div>
+              </div>
+            </div>
+            <div class="extra__info__section__data">
+              <p>Investering i husning til arbejdere</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>3%</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <!-- ARTICLE 2 -->
+          <article class="extra__info__section">
+            <h2>Fællesskabsydelser</h2>
+            <div class="extra__info__section__data">
+              <p>Uddannelsesydelser til fællesskaber</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>4%</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <!-- ARTICLE 3 -->
+          <article class="extra__info__section">
+            <h2>Træning af arbejdere</h2>
+            <div class="extra__info__section__data">
+              <p>Træning af arbejdere</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>5%</p>
+                </div>
+              </div>
+            </div>
+            <div class="extra__info__section__data">
+              <p>Komité og andre komitérelaterede omkostninger</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>4%</p>
+                </div>
+              </div>
+            </div>
+            <div class="extra__info__section__data">
+              <p>Træning af komitémedlemmer</p>
+              <div class="progress__bar">
+                <div class="progress__bar__percent">
+                  <p>2%</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+        <section
+          id="instagram"
+          class="narrow_section"
+          data-component="components/instagram.html"
+        ></section>
+      </main>
+      <!-- FOOTER -->
+      <footer data-component="components/footer.html"></footer>
+    </div>
+  </body>
+</html>
