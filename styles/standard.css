@@ -87,6 +87,10 @@ main {
   font-weight: 300;
 }
 
+.narrow_section {
+  padding: 6.5rem 7rem 8rem;
+}
+
 /* Arrow Up */
 #arrow {
   height: 50px;
@@ -428,6 +432,10 @@ footer {
 
 /* MIDDLE CASES */
 @media screen and (max-width: 630px) {
+  .narrow_section {
+    padding: 3rem 2rem 2rem;
+  }
+
   #header__inside {
     justify-content: space-around;
   }
