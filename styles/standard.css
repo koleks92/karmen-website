@@ -53,7 +53,7 @@ h4,
 h5,
 h6,
 a,
-button {
+button, p, span {
   font-family: "Rubik", sans-serif;
   color: var(--headings);
 }
@@ -63,8 +63,7 @@ a {
   color: var(--black);
 }
 
-p,
-span,
+
 input {
   font-family: "Roboto", sans-serif;
 }
