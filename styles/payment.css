@@ -2,7 +2,7 @@
 
 #main__section {
   display: grid;
-  gap: 2rem;
+  gap: 4rem;
   background-color: var(--special-section-bg);
 }
 
@@ -27,8 +27,6 @@
   padding: 5rem;
   box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
 }
-
-
 
 form input {
   font-family: "Rubik", sans-serif;
@@ -68,6 +66,95 @@ form .button {
 }
 
 #address__message {
-    min-height: 2rem;
-    color: #000000;
+  min-height: 2rem;
+  color: #000000;
+}
+
+/* PAYMENT CONTAINER */
+
+#payment__container {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  border-radius: 30px;
+  background-color: var(--bg);
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* OVERVIEW */
+#overview {
+  grid-column: 1 / 6;
+  background-color: var(--pink);
+  padding: 3rem;
+}
+
+#overview h2 {
+  font-weight: 600;
+}
+
+#overview__inside {
+  padding: 3rem;
+}
+
+#overview__inside {
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.bold {
+  font-weight: 500;
+}
+
+.overview__inside__item,
+.overview__inside__sum,
+.overview__inside__extra {
+  display: grid;
+  grid-template-columns: 4fr 2fr;
+}
+
+.overview__inside__sum {
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  border-bottom: 6px solid var(--dark-pink);
+}
+
+.overview__inside__sum.last {
+  border-bottom: none;
+}
+
+.item__name {
+  grid-column: 1 / 2;
+}
+
+.item__amount,
+.item__sum,
+.item__transport {
+  grid-column: 2 / -1;
+}
+
+/* PAYMENT */
+#payment {
+  grid-column: 6 / -1;
+  display: grid;
+  grid-template-rows: repeat(6, 1fr);
+}
+
+#payment__selector {
+  grid-row: 1 / 2;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-top: 3rem;
+  border-bottom: 2px solid #f2f4f6;
+  font-size: 18px;
+  line-height: 150%;
+}
+
+.payment__choice {
+    text-align: center;
+  height: 100%;
+  width: 20%;
+}
+
+.selected {
+  border-bottom: 4px solid var(--dark-pink);
 }

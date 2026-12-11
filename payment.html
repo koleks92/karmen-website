@@ -83,42 +83,47 @@
               </label>
               <span id="address__message"></span>
 
-              <button class="button" type="submit">Til Betaling</a>
+              <button class="button" type="submit">Til betaling</a>
             </form>
           </div>
           <!-- PAYMENT OVERVIEW -->
           <section id="payment__container">
             <div id="overview">
-              <h2>Betaling oversight</h2>
+              <h2>Betaling oversigt</h2>
               <div id="overview__inside">
                 <div class="overview__inside__item">
-                  <p>Name</p>
-                  <p>Amount</p>
+                  <p class="item__name">Mini staffeli</p>
+                  <p class="item__amount">1 stk.</p>
                 </div>
                 <div class="overview__inside__item">
-                  <p>Name</p>
-                  <p>Amount</p>
+                  <p class="item__name">Sukkulent</p>
+                  <p class="item__amount">2 stk.</p>
                 </div>
-                <div id="overview__inside__sum">
-                  <p>Sum:</p>
-                  <p>130 dkk</p>
+                <div class="overview__inside__sum">
+                  <p class="item__name bold">Sum:</p>
+                  <p class="item__sum bold">130 dkk</p>
                 </div>
-                <div id="overview__inside__extra">
-                  <p>Fragt</p>
-                  <p>30 dkk</p>
+                <div class="overview__inside__extra">
+                  <p class="item__name">Fragt</p>
+                  <p class="item__transport">30 dkk</p>
                 </div>
-                <div id="overview__inside__extra">
-                  <p>Moms</p>
-                  <p>32.5 dkk</p>
+                <div class="overview__inside__extra">
+                  <p class="item__name">Moms</p>
+                  <p class="item__tax">32.5 dkk</p>
                 </div>
-
-                <div id="overview__inside__sum">
-                  <p>Total sum:</p>
-                  <p>130 dkk</p>
+                <div class="overview__inside__sum last">
+                  <p class="item__name bold">Total sum:</p>
+                  <p class="item__total bold">130 dkk</p>
                 </div>
               </div>
             </div>
-            <div id="payment"></div>
+            <div id="payment">
+                <div id="payment__selector">
+                    <div id="card" class="payment__choice selected">Kreditkort</div>
+                    <div id="mobilepay" class="payment__choice">Mobile pay</div>
+                    <div id="paypal" class="payment__choice">Paypal</div>
+                </div>
+            </div>
           </section>
         </div>
       </main>
