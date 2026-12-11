@@ -1,0 +1,129 @@
+@import url(standard.css);
+
+/* SHOPPING CART */
+#cart__section {
+  display: grid;
+  gap: 2rem;
+  background-color: var(--special-section-bg);
+}
+
+#cart__section > a {
+    justify-self: end;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1.5rem;
+    width: fit-content;
+    height: fit-content;
+    margin-right: clamp(1rem, 2rem + 2vw, 4rem);
+}
+
+.product {
+  display: flex;
+  flex-direction: row;
+  max-height: 10rem;
+  margin-left: 4rem;
+  transition:
+    background-color 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+  border-radius: 5px;
+  position: relative;
+}
+
+.x__button {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  width: 1rem;
+  height: 1rem;
+}
+
+.x__button img {
+  height: 100%;
+}
+
+.product__image {
+  position: relative;
+  left: -4rem;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0.5rem 0;
+  background-color: #ffe9e9;
+  transition: box-shadow 0.2s ease-in-out;
+  border-radius: 5px;
+}
+
+.product__info {
+  flex: 3;
+  display: flex;
+  align-items: center;
+}
+
+.product__image > img {
+  max-height: 90%;
+}
+
+.product__amount {
+  display: flex;
+  flex: 1;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  font-family: "Rubik", sans-serif;
+  border: 2px solid var(--dark-pink);
+  height: 3.5rem;
+  border-radius: 5px;
+}
+
+.amount,
+.minus__button,
+.plus__button {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.amount {
+  background-color: var(--dark-pink);
+  color: var(--bg);
+  height: 100%;
+  width: 100%;
+}
+
+.product__title,
+.product__price {
+  display: flex;
+  flex: 2;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Rubik", sans-serif;
+}
+
+.product__title p:first-child,
+.product__price span {
+  color: var(--headings);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.product__title p:nth-child(2),
+.product__price p:nth-child(2) {
+  margin-top: 0.5rem;
+  color: var(--input-text);
+  font-size: 16px;
+}
+
+/* Product effect */
+.product:hover {
+  background-color: var(--bg);
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.product:hover .product__image {
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}

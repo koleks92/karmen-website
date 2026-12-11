@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/cart.css" />
+    <script src="scripts/standard.js" defer></script>
+    <script src="scripts/cart.js" defer></script>
+
+    <title>Karmen Site</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <!-- HEADER -->
+      <header data-component="components/header.html"></header>
+      <!-- MAIN -->
+      <main>
+        <!-- ARROW UP -->
+        <div data-component="components/arrow.html"></div>
+        <!-- BREADCRUMBS -->
+        <div id="breadcrumbs">
+          <a href="index.html" class="pointer" id="first"
+            ><img alt="Home" src="images/breadcrumbs/home-gray.png" /><span
+              >Forside</span
+            ></a
+          >
+          <a href="products.html" class="pointer"
+            ><img
+              alt="Products"
+              src="images/breadcrumbs/shopping-gray.png"
+            /><span>Produkter</span></a
+          >
+          <a href="cart.html" class="pointer current"
+            ><img alt="Cart" src="images/breadcrumbs/cart-gray.png" /><span
+              >Kurv</span
+            ></a
+          >
+          <a href="payment.html" class="pointer" id="last"
+            ><img alt="Card" src="images/breadcrumbs/card-gray.png" /><span
+              >Betaling</span
+            ></a
+          >
+        </div>
+        <!-- CART -->
+        <section id="cart__section" class="narrow_section">
+          <h1>Indkøbskurv</h1>
+          <div class="product">
+            <div class="x__button">
+              <img alt="Remove item" src="images/x.png" />
+            </div>
+
+            <div class="product__image">
+              <img alt="Canvas" src="images/staffeli-1.png" />
+            </div>
+            <div class="product__info">
+              <div class="product__title">
+                <div>
+                  <p>Mini staffeli</p>
+                  <p>Inkl. malerlærred</p>
+                </div>
+              </div>
+              <div class="product__amount">
+                <div class="minus__button">-</div>
+                <div class="amount">1</div>
+                <div class="plus__button">+</div>
+              </div>
+              <div class="product__price">
+                <div><span>30</span> <span>kr</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="product">
+            <div class="x__button">
+              <img alt="Remove item" src="images/x.png" />
+            </div>
+            <div class="product__image">
+              <img alt="Canvas" src="images/plante-3.png" />
+            </div>
+            <div class="product__info">
+              <div class="product__title">
+                <div>
+                  <p>Sukkulent</p>
+                  <p>Grøn plante</p>
+                </div>
+              </div>
+              <div class="product__amount">
+                <div class="minus__button">-</div>
+                <div class="amount">1</div>
+                <div class="plus__button">+</div>
+              </div>
+              <div class="product__price">
+                <div><span>30</span> <span>kr</span></div>
+              </div>
+            </div>
+          </div>
+          <a class="button" href="payment.html">Gå til Betaling</a>
+        </section>
+      </main>
+      <!-- FOOTER -->
+      <footer data-component="components/footer.html"></footer>
+    </div>
+  </body>
+</html>

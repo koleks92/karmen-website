@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/payment.css" />
+    <script src="scripts/standard.js" defer></script>
+    <script src="scripts/cart.js" defer></script>
+        <script src="scripts/validation.js" defer></script>
+
+
+    <title>Karmen Site</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <!-- HEADER -->
+      <header data-component="components/header.html"></header>
+      <!-- MAIN -->
+      <main>
+        <!-- ARROW UP -->
+        <div data-component="components/arrow.html"></div>
+        <!-- BREADCRUMBS -->
+        <div id="breadcrumbs">
+          <a href="index.html" class="pointer" id="first"
+            ><img alt="Home" src="images/breadcrumbs/home-gray.png" /><span
+              >Forside</span
+            ></a
+          >
+          <a href="products.html" class="pointer"
+            ><img
+              alt="Products"
+              src="images/breadcrumbs/shopping-gray.png"
+            /><span>Produkter</span></a
+          >
+          <a href="cart.html" class="pointer"
+            ><img alt="Cart" src="images/breadcrumbs/cart-gray.png" /><span
+              >Kurv</span
+            ></a
+          >
+          <a href="payment.html" class="pointer current" id="last"
+            ><img alt="Card" src="images/breadcrumbs/card-gray.png" /><span
+              >Betaling</span
+            ></a
+          >
+        </div>
+        <!-- PAYMENT -->
+        <div id="main__section" class="narrow_section">
+          <!-- ADDRESS -->
+          <div id="address__container">
+            <h1>Fakturering</h1>
+            <form id="address__form" target="#payment__container">
+              <label>
+                <span>Adresse</span>
+                <input
+                  type="text"
+                  name="address"
+                  autocomplete="street-address"
+                />
+              </label>
+              <div id="city_post">
+                <label>
+                  <span>By</span>
+                  <input
+                    type="text"
+                    name="city"
+                    autocomplete="address-level2"
+                  />
+                </label>
+                <label>
+                  <span>Postnummer</span>
+                  <input
+                    type="text"
+                    name="postcode"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                  />
+                </label>
+              </div>
+
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" />
+              </label>
+              <span id="address__message"></span>
+
+              <button class="button" type="submit">Til Betaling</a>
+            </form>
+          </div>
+          <!-- PAYMENT OVERVIEW -->
+          <section id="payment__container">
+            <div id="overview">
+              <h2>Betaling oversight</h2>
+              <div id="overview__inside">
+                <div class="overview__inside__item">
+                  <p>Name</p>
+                  <p>Amount</p>
+                </div>
+                <div class="overview__inside__item">
+                  <p>Name</p>
+                  <p>Amount</p>
+                </div>
+                <div id="overview__inside__sum">
+                  <p>Sum:</p>
+                  <p>130 dkk</p>
+                </div>
+                <div id="overview__inside__extra">
+                  <p>Fragt</p>
+                  <p>30 dkk</p>
+                </div>
+                <div id="overview__inside__extra">
+                  <p>Moms</p>
+                  <p>32.5 dkk</p>
+                </div>
+
+                <div id="overview__inside__sum">
+                  <p>Total sum:</p>
+                  <p>130 dkk</p>
+                </div>
+              </div>
+            </div>
+            <div id="payment"></div>
+          </section>
+        </div>
+      </main>
+      <!-- FOOTER -->
+      <footer data-component="components/footer.html"></footer>
+    </div>
+  </body>
+</html>

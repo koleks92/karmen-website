@@ -53,7 +53,9 @@ h4,
 h5,
 h6,
 a,
-button, p, span {
+button,
+p,
+span {
   font-family: "Rubik", sans-serif;
   color: var(--headings);
 }
@@ -62,7 +64,6 @@ a {
   text-decoration: none;
   color: var(--black);
 }
-
 
 input {
   font-family: "Roboto", sans-serif;
@@ -85,6 +86,7 @@ button,
 main {
   max-width: 1440px;
   margin: 0 auto;
+  width: 100%;
 }
 
 .gray_heading {
@@ -222,6 +224,84 @@ header {
 .navbar__link:hover #navbar__dropdown,
 .navbar__link:focus-within #navbar__dropdown {
   display: flex;
+}
+
+/* BREADCRUMBS */
+#breadcrumbs {
+  width: 800px;
+  margin: 2em auto;
+  display: grid;
+  grid: 1fr / repeat(4, 1fr);
+  gap: 1%;
+}
+
+#breadcrumbs a span {
+  font-size: 20px;
+  font-weight: 500;
+  color: #8093a7;
+}
+
+.pointer {
+  height: 80px;
+  position: relative;
+  background: #f3f5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.pointer:before {
+  content: "";
+  position: absolute;
+  left: 0px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 30px solid white;
+  border-top: 40px solid transparent;
+  border-bottom: 40px solid transparent;
+}
+
+#first:before {
+  border-left: none;
+}
+
+#first {
+  border-bottom-left-radius: 16px;
+  border-top-left-radius: 16px;
+}
+
+.pointer:after {
+  content: "";
+  position: absolute;
+  right: -29px;
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 30px solid #f3f5fa;
+  border-top: 40px solid transparent;
+  border-bottom: 40px solid transparent;
+  z-index: 1;
+}
+
+#last:after {
+  border-left: none;
+}
+
+#last {
+  border-bottom-right-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.current,
+.pointer:hover {
+  background: #f9c4d2;
+  color: #fff;
+}
+
+.current:after,
+.pointer:hover:after {
+  border-left: 30px solid #f9c4d2;
 }
 
 /* FOOTER */
