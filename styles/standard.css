@@ -81,6 +81,7 @@ button,
 
 .button:hover {
   box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
 }
 
 main {
@@ -96,6 +97,10 @@ main {
 
 .narrow_section {
   padding: 6.5rem 7rem 8rem;
+}
+
+.clicker:hover {
+  cursor: pointer;
 }
 
 /* Arrow Up */

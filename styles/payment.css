@@ -210,8 +210,6 @@ form .button {
     padding: 2rem !important;
   }
 
-  #payment__container {
-  }
 
   #overview {
     grid-column: 1 / -1;
