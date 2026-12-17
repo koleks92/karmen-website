@@ -1,0 +1,23 @@
+@import url(standard.css);
+
+#thanks {
+  margin-left: clamp(1rem, 1vw + 5rem, 6rem);
+  max-width: 500px;
+  min-height: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+#thanks h1 {
+  color: var(--dark-pink);
+  font-size: 72px;
+  font-weight: 500;
+}
+
+#thanks h2 {
+  color: var(--dark-pink);
+  font-size: 36px;
+  font-weight: 400;
+}

@@ -16,7 +16,7 @@
   margin-bottom: 4rem;
 }
 
-/* ADDRESS FORM */
+/* ADDRESS FORM / CARD FORM */
 
 #address__container form {
   display: flex;
@@ -34,7 +34,8 @@ form input {
   border: 0;
   line-height: 150%;
   border-bottom: 1px solid #f2f4f6;
-  min-width: none;
+  min-width: 0;
+  width: 100%;
 }
 
 form input:focus {
@@ -52,7 +53,8 @@ form span {
   color: #979797;
 }
 
-#city_post {
+#city_post,
+#date_cvv {
   display: flex;
   gap: 3rem;
 }
@@ -65,7 +67,8 @@ form .button {
   font-size: 16px;
 }
 
-#address__message {
+#address__message,
+#card__message {
   min-height: 2rem;
   color: #000000;
 }
@@ -150,11 +153,77 @@ form .button {
 }
 
 .payment__choice {
-    text-align: center;
+  text-align: center;
   height: 100%;
   width: 20%;
 }
 
 .selected {
   border-bottom: 4px solid var(--dark-pink);
+}
+
+.payment__card {
+  grid-row: 2 / -1;
+  min-width: 0;
+  display: none;
+}
+
+.show {
+  display: block;
+}
+
+#card__payment form {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 5rem;
+}
+
+#card__payment button {
+  align-self: flex-end;
+}
+
+.payment__card__extra {
+  margin: auto;
+}
+
+.extra__button {
+  padding: 1rem;
+}
+
+/* RWD */
+
+@media screen and (max-width: 1024px) {
+  #breadcrumbs {
+    display: none;
+  }
+
+  .narrow_section {
+    padding: 2rem 2rem 3rem;
+  }
+
+  #address__container h1 {
+    margin-bottom: 1rem;
+  }
+
+  form {
+    padding: 2rem !important;
+  }
+
+  #payment__container {
+  }
+
+  #overview {
+    grid-column: 1 / -1;
+    padding: 0rem;
+  }
+
+  #overview h2 {
+    margin: 1rem 1rem;
+    font-weight: 500;
+  }
+
+  #payment {
+    grid-column: 1 / -1;
+  }
 }
