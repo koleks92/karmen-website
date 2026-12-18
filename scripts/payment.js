@@ -127,7 +127,7 @@ paymentSelectors.forEach((selector) => {
     paymentCards.forEach((card) => {
       card.classList.remove("show");
 
-      if (card.id === selector.id) {
+      if (card.id === selector.dataset.target) {
         card.classList.add("show");
       }
     });

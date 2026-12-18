@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="styles/payment.css" />
     <script src="scripts/standard.js" defer></script>
     <script src="scripts/cart.js" defer></script>
-    <script type="module" src="scripts/payment.js" defer></script>
+    <script type="module" src="scripts/payment.js"></script>
 
     <title>Karmen Site</title>
   </head>
@@ -50,35 +50,22 @@
             <form id="address__form" target="#payment__container">
               <label>
                 <span>Adresse</span>
-                <input
-                  type="text"
-                  name="address"
-                  autocomplete="street-address"
-                />
+                <input type="text" name="address" />
               </label>
               <div id="city_post">
                 <label>
                   <span>By</span>
-                  <input
-                    type="text"
-                    name="city"
-                    autocomplete="address-level2"
-                  />
+                  <input type="text" name="city" />
                 </label>
                 <label>
                   <span>Postnummer</span>
-                  <input
-                    type="text"
-                    name="postcode"
-                    inputmode="numeric"
-                    autocomplete="postal-code"
-                  />
+                  <input type="text" name="postcode" inputmode="numeric" />
                 </label>
               </div>
 
               <label>
                 <span>Email</span>
-                <input type="email" name="email" autocomplete="email" />
+                <input type="email" name="email" />
               </label>
               <span id="address__message"></span>
 
@@ -118,24 +105,25 @@
             </div>
             <div id="payment">
               <div id="payment__selector">
-                <div id="card__payment" class="payment__choice selected">
+                <div
+                  class="payment__choice selected"
+                  data-target="card__payment"
+                >
                   Kreditkort
                 </div>
-                <div id="mobilepay__payment" class="payment__choice">
+                <div class="payment__choice" data-target="mobilepay__payment">
                   Mobile pay
                 </div>
-                <div id="paypal__payment" class="payment__choice">Paypal</div>
+                <div class="payment__choice" data-target="paypal__payment">
+                  Paypal
+                </div>
               </div>
               <!-- CARD PAYMENT -->
               <div id="card__payment" class="payment__card show">
                 <form id="card__form" action="thanks.html">
                   <label>
                     <span>Kort nummer</span>
-                    <input
-                      type="text"
-                      name="kort_nummer"
-                      autocomplete="cc-number"
-                    />
+                    <input type="text" name="kort_nummer" />
                   </label>
                   <div id="date_cvv">
                     <label>
@@ -144,17 +132,12 @@
                     </label>
                     <label>
                       <span>CVV</span>
-                      <input
-                        type="text"
-                        name="cvv"
-                        inputmode="numeric"
-                        autocomplete="cc-csc"
-                      />
+                      <input type="text" name="cvv" inputmode="numeric" />
                     </label>
                   </div>
                   <label>
                     <span>Name</span>
-                    <input type="text" name="name" autocomplete="cc-name" />
+                    <input type="text" name="name" />
                   </label>
                   <span id="card__message"></span>
                   <button class="button" type="submit">Bestil nu</button>

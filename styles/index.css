@@ -11,7 +11,7 @@
   width: 100%;
 }
 
-#hero_img {
+.hero_img {
   grid-row: 1 / -1;
   grid-column: 1 / -1;
 }
@@ -261,7 +261,7 @@
 
   .product__image {
     left: 0;
-    aspect-ratio: 2 / 1;
+    padding: 1rem;
   }
 
   .product__image > img {
@@ -317,7 +317,7 @@
     aspect-ratio: 1 / 1;
   }
 
-  #hero_img {
+  .hero_img {
     height: 100%;
   }
 

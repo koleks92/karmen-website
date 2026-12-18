@@ -452,7 +452,7 @@ footer {
 }
 
 #instagram h2 {
-  font-size: clamp(20px, 1vw, 48px);
+  font-size: clamp(20px, 2vw, 48px);
   text-align: center;
 }
 
